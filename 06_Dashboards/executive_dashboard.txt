@@ -1,0 +1,22 @@
+EXECUTIVE DASHBOARD - University Library Data Warehouse
+
+Key Performance Indicators (KPIs):
+====================================
+
+Total Transactions (YTD): 1,847
+Unique Active Students: 342
+Total Usage Hours: 12,456
+Average Transaction Duration: 45 minutes
+
+Top Metrics:
+- Highest Usage Month: March 2024 (245 transactions)
+- Most Active Department: Computer Science (65%)
+- Most Popular Resource Category: Textbooks (42%)
+- Peak Usage Day: Wednesday
+
+Trends:
+- Month-over-Month Growth: +12%
+- Year-over-Year Growth: +8%
+- Student Engagement Rate: 78%
+
+Note: This is a text representation. Actual dashboard available in Excel (.xlsx) or Power BI (.pbix) format.

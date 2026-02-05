@@ -1,0 +1,27 @@
+DEPARTMENT DASHBOARD - Computer Science
+
+Department Metrics:
+===================
+
+Active Students: 156
+Total Checkouts: 324
+Digital Downloads: 567
+Room Bookings: 89
+
+Resource Breakdown:
+- Textbooks: 42%
+- Reference Books: 28%
+- Fiction: 18%
+- Journals: 12%
+
+Monthly Trend:
+- January: 85 checkouts
+- February: 92 checkouts
+- March: 78 checkouts
+
+Top Resources:
+1. Introduction to Algorithms (45 checkouts)
+2. Clean Code (38 checkouts)
+3. Database Systems Concepts (32 checkouts)
+
+Note: This is a text representation. Actual dashboard available in Excel (.xlsx) or Power BI (.pbix) format.

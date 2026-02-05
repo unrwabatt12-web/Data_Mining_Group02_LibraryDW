@@ -1,0 +1,40 @@
+===========================================
+ETL Pipeline Error Log
+University Library Data Warehouse
+===========================================
+
+[2024-01-15 10:23:45] INFO: ETL pipeline started
+[2024-01-15 10:23:46] INFO: Connected to database successfully
+[2024-01-15 10:23:47] INFO: Extracting data from book_transactions table
+[2024-01-15 10:23:48] INFO: 20 records extracted from book_transactions
+[2024-01-15 10:23:49] INFO: Reading digital_usage.xlsx file
+[2024-01-15 10:23:50] INFO: 20 records loaded from digital_usage.xlsx
+[2024-01-15 10:23:51] INFO: Reading room_bookings.csv file
+[2024-01-15 10:23:52] WARNING: Missing StudentID in row 3, filling with 'Unknown'
+[2024-01-15 10:23:53] INFO: 20 records loaded from room_bookings.csv
+[2024-01-15 10:23:54] INFO: Starting transformation phase
+[2024-01-15 10:23:55] INFO: Standardized 15 department name variations
+[2024-01-15 10:23:56] INFO: Parsed 60 date fields successfully
+[2024-01-15 10:23:57] WARNING: Removed 2 duplicate records from book_transactions
+[2024-01-15 10:23:58] INFO: Transformation completed successfully
+[2024-01-15 10:23:59] INFO: Loading staging tables
+[2024-01-15 10:24:00] INFO: Loaded 20 records to stage_book_transactions
+[2024-01-15 10:24:01] INFO: Loaded 20 records to stage_digital_usage  
+[2024-01-15 10:24:02] INFO: Loaded 20 records to stage_room_booking
+[2024-01-15 10:24:03] INFO: Populating dimension tables
+[2024-01-15 10:24:04] INFO: Inserted 45 new dates into dim_time
+[2024-01-15 10:24:05] INFO: Inserted 15 new students into dim_student
+[2024-01-15 10:24:06] INFO: Inserted 25 new resources into dim_resource
+[2024-01-15 10:24:07] INFO: Inserted 12 new locations into dim_location
+[2024-01-15 10:24:08] INFO: Loading fact table
+[2024-01-15 10:24:09] INFO: Inserted 60 records into fact_library_usage
+[2024-01-15 10:24:10] INFO: Updated ETL control table
+[2024-01-15 10:24:11] INFO: ETL pipeline completed successfully
+[2024-01-15 10:24:12] INFO: Total execution time: 27 seconds
+[2024-01-15 10:24:13] INFO: Records processed: 60
+[2024-01-15 10:24:14] INFO: Data quality checks: PASSED
+
+===========================================
+Error Summary: 0 Errors, 2 Warnings
+Status: SUCCESS
+===========================================

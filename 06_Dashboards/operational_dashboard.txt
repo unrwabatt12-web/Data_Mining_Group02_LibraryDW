@@ -1,0 +1,27 @@
+OPERATIONAL DASHBOARD - Real-Time Library Status
+
+Current Status (Last Updated: 10:30 AM):
+=========================================
+
+Books Currently Checked Out: 127
+Overdue Items: 8
+Available Study Rooms: 3/10
+
+Today's Activity:
+- Checkouts Today: 23
+- Returns Today: 18
+- Room Bookings Today: 12
+
+Resource Availability:
+- R101: OCCUPIED (until 2:00 PM)
+- R102: AVAILABLE
+- R103: OCCUPIED (until 4:30 PM)
+- R104: AVAILABLE
+- R105: OCCUPIED (until 12:00 PM)
+
+Alerts:
+- 8 overdue items requiring follow-up
+- Room 103 needs maintenance
+- High demand for programming textbooks
+
+Note: This is a text representation. Actual dashboard available in Excel (.xlsx) or Power BI (.pbix) format with auto-refresh.

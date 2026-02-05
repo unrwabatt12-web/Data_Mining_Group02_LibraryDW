@@ -1,0 +1,21 @@
+BookingID,RoomNumber,BookingDate,TimeSlot,StudentID,DurationHours,Purpose
+5001,R101,3/1/2024,Morning,STU-2024-001,2,Study
+5002,R-101,1-Mar-24,8AM-10AM,STU-2024-002,2,Group Project
+5003,Room101,3/2/2024,AM,,1.5,Study
+5004,R102,2-Mar-24,Afternoon,STU-2024-003,3,Meeting
+5005,R-102,3/3/2024,1PM-4PM,STU-2024-004,3,Group Project
+5006,Room102,3-Mar-24,PM,,2,Study
+5007,R103,3/4/2024,Morning,STU-2024-005,2.5,Study
+5008,R-103,4-Mar-24,8AM-10AM,STU-2024-006,2,Meeting
+5009,Room103,3/5/2024,AM,,1,Study
+5010,R104,5-Mar-24,Afternoon,STU-2024-007,3.5,Group Project
+5011,R-104,6-Mar-24,1PM-4PM,STU-2024-008,3,Study
+5012,Room104,6-Mar-24,PM,,2,Study
+5013,R105,3/7/2024,Morning,STU-2024-009,2,Meeting
+5014,R-105,7-Mar-24,8AM-10AM,STU-2024-010,2,Study
+5015,Room105,3/8/2024,AM,,1.5,Study
+5016,R101,8-Mar-24,Morning,STU-2024-001,2,Study
+5016,R-101,8-Mar-24,Morning,STU-2024-001,2,Study
+5017,R102,3/9/2024,Afternoon,STU-2024-011,3,Group Project
+5018,Room102,9-Mar-24,PM,,2,Meeting
+5019,R103,3/10/2024,Morning,STU-2024-012,2.5,Study
